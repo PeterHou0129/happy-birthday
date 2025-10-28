@@ -1,0 +1,14 @@
+{
+  "name": "Scrim-s0o1cv",
+  "description": "https://scrimba.com/s0o1cv/s0coopv4mi/head",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
